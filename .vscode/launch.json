@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run CourseRegistration",
+            "request": "launch",
+            "mainClass": "courseregistration.CourseRegistration",
+            "javaExec": "C:\\Program Files\\BellSoft\\LibericaJDK-25-Full\\bin\\java.exe"
+        }
+    ]
+}

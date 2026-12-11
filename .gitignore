@@ -1,0 +1,7 @@
+# Compiled outputs
+CourseRegistration/build/
+CourseRegistration/dist/
+*.class
+
+# NetBeans private files
+CourseRegistration/nbproject/private/

@@ -1,0 +1,17 @@
+{
+    "java.jdt.ls.java.home": "C:\\Program Files\\BellSoft\\LibericaJDK-25-Full",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-25",
+            "path": "C:\\Program Files\\BellSoft\\LibericaJDK-25-Full",
+            "default": true
+        }
+    ],
+    "java.project.sourcePaths": [
+        "CourseRegistration/src"
+    ],
+    "java.project.outputPath": "CourseRegistration/build/classes",
+    "java.project.referencedLibraries": [
+        "CourseRegistration/ojdbc6.jar"
+    ]
+}
