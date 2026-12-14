@@ -27,12 +27,11 @@ public class ReportsView {
         title.getStyleClass().add("title");
 
         statsTable = new TableView<>();
-        statsTable.getColumns().addAll(
-                UIHelper.col("Code", "code"),
-                UIHelper.col("Title", "title"),
-                UIHelper.col("Capacity", "capacity"),
-                UIHelper.col("Registered", "registered"),
-                UIHelper.col("Available", "available"));
+        statsTable.getColumns().add(UIHelper.col("Code", "code"));
+        statsTable.getColumns().add(UIHelper.col("Title", "title"));
+        statsTable.getColumns().add(UIHelper.col("Capacity", "capacity"));
+        statsTable.getColumns().add(UIHelper.col("Registered", "registered"));
+        statsTable.getColumns().add(UIHelper.col("Available", "available"));
         statsTable.setColumnResizePolicy(TableView.CONSTRAINED_RESIZE_POLICY_FLEX_LAST_COLUMN);
 
         onlyAvailable = new CheckBox("Show only courses with available seats");
@@ -49,11 +48,10 @@ public class ReportsView {
         Button searchBtn = new Button("Search");
 
         studentTable = new TableView<>();
-        studentTable.getColumns().addAll(
-                UIHelper.col("ID", "id"),
-                UIHelper.col("Name", "name"),
-                UIHelper.col("Email", "email"),
-                UIHelper.col("Major", "major"));
+        studentTable.getColumns().add(UIHelper.col("ID", "id"));
+        studentTable.getColumns().add(UIHelper.col("Name", "name"));
+        studentTable.getColumns().add(UIHelper.col("Email", "email"));
+        studentTable.getColumns().add(UIHelper.col("Major", "major"));
         studentTable.setColumnResizePolicy(TableView.CONSTRAINED_RESIZE_POLICY_FLEX_LAST_COLUMN);
 
         searchBtn.setOnAction(e -> searchStudents(searchField.getText().trim()));

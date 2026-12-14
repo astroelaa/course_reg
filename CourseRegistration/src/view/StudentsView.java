@@ -25,12 +25,11 @@ public class StudentsView {
         title.getStyleClass().add("title");
 
         table = new TableView<>();
-        table.getColumns().addAll(
-                UIHelper.col("ID", "id"),
-                UIHelper.col("Name", "name"),
-                UIHelper.col("Email", "email"),
-                UIHelper.col("Phone", "phone"),
-                UIHelper.col("Major", "major"));
+        table.getColumns().add(UIHelper.col("ID", "id"));
+        table.getColumns().add(UIHelper.col("Name", "name"));
+        table.getColumns().add(UIHelper.col("Email", "email"));
+        table.getColumns().add(UIHelper.col("Phone", "phone"));
+        table.getColumns().add(UIHelper.col("Major", "major"));
         table.setColumnResizePolicy(TableView.CONSTRAINED_RESIZE_POLICY_FLEX_LAST_COLUMN);
         table.setPrefHeight(250);
 

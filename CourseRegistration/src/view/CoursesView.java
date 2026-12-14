@@ -25,13 +25,12 @@ public class CoursesView {
         title.getStyleClass().add("title");
 
         table = new TableView<>();
-        table.getColumns().addAll(
-                UIHelper.col("ID", "id"),
-                UIHelper.col("Code", "code"),
-                UIHelper.col("Title", "title"),
-                UIHelper.col("Hours", "creditHours"),
-                UIHelper.col("Instructor", "instructor"),
-                UIHelper.col("Capacity", "capacity"));
+        table.getColumns().add(UIHelper.col("ID", "id"));
+        table.getColumns().add(UIHelper.col("Code", "code"));
+        table.getColumns().add(UIHelper.col("Title", "title"));
+        table.getColumns().add(UIHelper.col("Hours", "creditHours"));
+        table.getColumns().add(UIHelper.col("Instructor", "instructor"));
+        table.getColumns().add(UIHelper.col("Capacity", "capacity"));
         table.setColumnResizePolicy(TableView.CONSTRAINED_RESIZE_POLICY_FLEX_LAST_COLUMN);
         table.setPrefHeight(250);
 

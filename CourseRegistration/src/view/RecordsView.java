@@ -23,13 +23,12 @@ public class RecordsView {
         title.getStyleClass().add("title");
 
         table = new TableView<>();
-        table.getColumns().addAll(
-                UIHelper.col("ID", "id"),
-                UIHelper.col("Student", "studentName"),
-                UIHelper.col("Code", "courseCode"),
-                UIHelper.col("Course", "courseTitle"),
-                UIHelper.col("Semester", "semester"),
-                UIHelper.col("Date", "regDate"));
+        table.getColumns().add(UIHelper.col("ID", "id"));
+        table.getColumns().add(UIHelper.col("Student", "studentName"));
+        table.getColumns().add(UIHelper.col("Code", "courseCode"));
+        table.getColumns().add(UIHelper.col("Course", "courseTitle"));
+        table.getColumns().add(UIHelper.col("Semester", "semester"));
+        table.getColumns().add(UIHelper.col("Date", "regDate"));
         table.setColumnResizePolicy(TableView.CONSTRAINED_RESIZE_POLICY_FLEX_LAST_COLUMN);
         table.setPrefHeight(300);
 
